@@ -1,0 +1,41 @@
+﻿@model List<BlogPost>
+@{
+    ViewData["Title"] = "Blog";
+}
+
+<h1 class="text-center mb-5 mt-5">Publish and share your thoughts!</h1>
+
+<form asp-action="Blog" method="post" class="text-center">
+    <label for="message" class="d-block mb-2">Message:</label>
+    <textarea id="message" name="message" rows="7" cols="70" placeholder="Type your message here"></textarea>
+
+    <div class="mt-3">
+        <input type="submit" value="Publish" class="btn btn-outline-custom">
+    </div>
+</form>
+
+<div class="mt-5">
+<h1>Recent Posts: </h1>
+    @if (Model != null && Model.Count > 0)
+    {
+        @foreach (var post in Model)
+        {
+            <div class="card mb-3">
+                <div class="card-body" style="background-color: #E5EBDD">
+                    <h5 class="card-title">User: @post.Username</h5>
+
+                    <p class="card-text">@post.Message</p>
+
+                    <small class="text-muted">Posted on @post.DatePosted</small>
+                </div>
+            </div>
+        }
+    }
+
+    else 
+    {
+        <p>No posts found. Be the first to publish a message!</p>
+    }
+</div>
+
+   

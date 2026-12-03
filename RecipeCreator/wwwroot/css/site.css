@@ -29,3 +29,26 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+
+.btn-outline-custom {
+    color: #6B705C;
+    border: 1px solid #6B705C;
+}
+
+.btn-outline-custom:hover {
+    background-color: #6B705C;
+    color: white;
+}
+
+.selected-ingredient {
+    background-color: #6B705C !important;
+    border: 1px solid #6B705C !important;
+    color: white !important;
+}
+
+.selected-ingredient:hover {
+    background-color: #596B56 !important;
+    border-color: #596B56 !important;
+    color: white !important;
+}
+
